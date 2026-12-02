@@ -1,6 +1,7 @@
 # 代理补充列表
 
 # 域名后缀匹配
+DOMAIN-SUFFIX,sourceforge.net
 DOMAIN,kan.waiguotai.top
 DOMAIN-SUFFIX,waiguotai.top
 DOMAIN-SUFFIX,epg.pw
