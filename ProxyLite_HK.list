@@ -2,7 +2,6 @@
 
 # 域名后缀匹配
 DOMAIN-SUFFIX,sourceforge.net
-DOMAIN,kan.waiguotai.top
 DOMAIN-SUFFIX,waiguotai.top
 DOMAIN-SUFFIX,epg.pw
 DOMAIN-SUFFIX,stream-link.online
@@ -28,6 +27,9 @@ DOMAIN-SUFFIX,shenniaokongque.top
 DOMAIN-SUFFIX,023168.xyz
 DOMAIN-SUFFIX,223789.xyz
 
+# 域名匹配
+DOMAIN,php.946985.filegear-sg.me
+DOMAIN,kan.waiguotai.top
 
 # 域名关键字匹配
 DOMAIN-KEYWORD,stream
