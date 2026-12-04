@@ -50,6 +50,7 @@ DOMAIN-SUFFIX,static-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,tvcastlive-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,mobileevent-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,social.ott.hinet.net
+DOMAIN,mobilelivebp-hamivideo.cdn.hinet.net
 
 # --- 台湾常见平台 ---
 DOMAIN-SUFFIX,gooodies.bid
