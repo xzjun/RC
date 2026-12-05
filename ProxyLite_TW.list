@@ -37,7 +37,6 @@ DOMAIN-SUFFIX,ofissaifreepc.akamaized.net
 DOMAIN-SUFFIX,ntdofifreepocpc.akamaized.net
 
 # --- Hami / HiNet ---
-DOMAIN,mobilelivebp-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,cdn.hinet.net
 DOMAIN-SUFFIX,hinet.net
 DOMAIN-KEYWORD,hamivideo
