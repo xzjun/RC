@@ -37,20 +37,9 @@ DOMAIN-SUFFIX,ofissaifreepc.akamaized.net
 DOMAIN-SUFFIX,ntdofifreepocpc.akamaized.net
 
 # --- Hami / HiNet ---
-DOMAIN,mobilelivebp-hamivideo.cdn.hinet.net
-DOMAIN-SUFFIX,hinet
 DOMAIN-SUFFIX,hinet.net
-DOMAIN-SUFFIX,cdn.hinet.net
-DOMAIN-SUFFIX,dns.hinet.net
-DOMAIN-SUFFIX,hamivideo
-DOMAIN-SUFFIX,hamivideo.hinet.net
-DOMAIN-SUFFIX,hamitv
-DOMAIN,scc.ott.hinet.net
-DOMAIN-SUFFIX,weblivea-hamivideo.cdn.hinet.net
-DOMAIN-SUFFIX,static-hamivideo.cdn.hinet.net
-DOMAIN-SUFFIX,tvcastlive-hamivideo.cdn.hinet.net
-DOMAIN-SUFFIX,hamivideo.cdn.hinet.net
-DOMAIN-SUFFIX,social.ott.hinet.net
+DOMAIN-KEYWORD,hamivideo
+DOMAIN-KEYWORD,hamitv
 
 # --- 台湾常见平台 ---
 DOMAIN-SUFFIX,gooodies.bid
