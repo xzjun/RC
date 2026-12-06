@@ -1,14 +1,10 @@
 # 直连补充列表(国内域名不解析时，防止走代理使用)
 # MyList
 # 域名后缀匹配
-DOMAIN-SUFFIX,sryze.cc
-DOMAIN-SUFFIX,scgczm.com
-DOMAIN-SUFFIX,netapitest.com
-DOMAIN-SUFFIX,aikanurlzzzonline.top
 DOMAIN-SUFFIX,abrillantlee.top
+DOMAIN-SUFFIX,aikanurlzzzonline.top
 DOMAIN-SUFFIX,aysshxd.com
 DOMAIN-SUFFIX,bestaistore.com
-DOMAIN-SUFFIX,pcbeta.com
 DOMAIN-SUFFIX,catvod.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,djicorp.com
@@ -19,26 +15,35 @@ DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
 DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,gtdji.com
-DOMAIN-SUFFIX,hndt.com
 DOMAIN-SUFFIX,hktvzby.com
+DOMAIN-SUFFIX,hndt.com
 DOMAIN-SUFFIX,kslive.17in.net
 DOMAIN-SUFFIX,livecodes.vip
+DOMAIN-SUFFIX,luyouxia.net
 DOMAIN-SUFFIX,mirrors.vsean.net
 DOMAIN-SUFFIX,mobaibox.com
+DOMAIN-SUFFIX,msi.cn
+DOMAIN-SUFFIX,msi.com
 DOMAIN-SUFFIX,myip.ipip.net
+DOMAIN-SUFFIX,netapitest.com
+DOMAIN-SUFFIX,pcbeta.com
 DOMAIN-SUFFIX,pcdnbox.com
 DOMAIN-SUFFIX,rockoncall.com
+DOMAIN-SUFFIX,scgczm.com
+DOMAIN-SUFFIX,shalou.net
 DOMAIN-SUFFIX,sis.jpush.io
+DOMAIN-SUFFIX,sryze.cc
 DOMAIN-SUFFIX,szjinxintech.com
+DOMAIN-SUFFIX,utvlive.top
 DOMAIN-SUFFIX,verde-x.com
 DOMAIN-SUFFIX,yangshipin.cn
 DOMAIN-SUFFIX,zegonetwork.com
 DOMAIN-SUFFIX,zxyxndc.top
-DOMAIN-SUFFIX,shalou.net
-DOMAIN-SUFFIX,msi.cn
-DOMAIN-SUFFIX,msi.com
-DOMAIN-SUFFIX,utvlive.top
+
 # 域名关键字匹配
 DOMAIN-KEYWORD,abrillantlee
 DOMAIN-KEYWORD,aysshxd
 DOMAIN-KEYWORD,galaxystore
+
+# IP段匹配
+IP-CIDR,149.30.255.81/32,no-resolve
