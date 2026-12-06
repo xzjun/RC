@@ -1,9 +1,12 @@
 # 直连补充列表(国内域名不解析时，防止走代理使用)
 # MyList
 # 域名后缀匹配
+DOMAIN-SUFFIX,266999.xyz
+DOMAIN-SUFFIX,51kandianshi.com
 DOMAIN-SUFFIX,abrillantlee.top
 DOMAIN-SUFFIX,aikanurlzzzonline.top
 DOMAIN-SUFFIX,aysshxd.com
+DOMAIN-SUFFIX,bdstatic.com
 DOMAIN-SUFFIX,bestaistore.com
 DOMAIN-SUFFIX,catvod.com
 DOMAIN-SUFFIX,cmvideo.cn
@@ -14,9 +17,13 @@ DOMAIN-SUFFIX,getui.net
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
 DOMAIN-SUFFIX,giteeusercontent.com
+DOMAIN-SUFFIX,gitv.tv
 DOMAIN-SUFFIX,gtdji.com
 DOMAIN-SUFFIX,hktvzby.com
 DOMAIN-SUFFIX,hndt.com
+DOMAIN-SUFFIX,hrbtv.net
+DOMAIN-SUFFIX,hupoyun.cn
+DOMAIN-SUFFIX,jianyangrongmei.cn
 DOMAIN-SUFFIX,kslive.17in.net
 DOMAIN-SUFFIX,livecodes.vip
 DOMAIN-SUFFIX,luyouxia.net
@@ -26,6 +33,7 @@ DOMAIN-SUFFIX,msi.cn
 DOMAIN-SUFFIX,msi.com
 DOMAIN-SUFFIX,myip.ipip.net
 DOMAIN-SUFFIX,netapitest.com
+DOMAIN-SUFFIX,nntv.cn
 DOMAIN-SUFFIX,pcbeta.com
 DOMAIN-SUFFIX,pcdnbox.com
 DOMAIN-SUFFIX,rockoncall.com
@@ -46,4 +54,10 @@ DOMAIN-KEYWORD,aysshxd
 DOMAIN-KEYWORD,galaxystore
 
 # IP段匹配
+IP-CIDR,8.155.43.98/32,no-resolve
+IP-CIDR,38.75.136.137/32,no-resolve
+IP-CIDR,38.190.254.52/32,no-resolve
+IP-CIDR,103.224.80.31/32,no-resolve
+IP-CIDR,106.54.185.27/32,no-resolve
+IP-CIDR,120.196.232.124/32,no-resolve
 IP-CIDR,149.30.255.81/32,no-resolve
