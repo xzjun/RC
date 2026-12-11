@@ -1,4 +1,4 @@
-# ===== 台湾流量 - LiTV / HiNet / NTD / ofiii / Hami / 4GTV / Gooodies =====
+# ===== 台湾流量 - LiTV / HiNet / NTD / ofiii / Hami / 4GTV =====
 
 # --- LiTV ---
 DOMAIN-SUFFIX,litv
@@ -56,9 +56,10 @@ DOMAIN-SUFFIX,4gtvfreepc-cds.cdn.hinet.net
 DOMAIN-SUFFIX,4gtvfreepcvod-cds.cdn.hinet.net
 
 # --- 台湾常见平台 ---
-DOMAIN-SUFFIX,akamaized.net
 DOMAIN-SUFFIX,catchplay.com
 DOMAIN,tra-ww000-cp.akamaized.net
+DOMAIN,kbro-cds.akamaized.net
+DOMAIN,live-1-twm.akamaized.net
 DOMAIN-SUFFIX,eltaott.tv
 DOMAIN-SUFFIX,gamer.com.tw
 DOMAIN-SUFFIX,kktv.com.tw
@@ -76,29 +77,5 @@ DOMAIN,tv.fltvshow.com.tw
 DOMAIN,www.dalitv.com.tw
 DOMAIN,5cac63a7bf69d.streamlock.net
 
-# --- Gooodies 聚合与外嵌直播流 ---
-DOMAIN-SUFFIX,gooodies.bid
-DOMAIN-SUFFIX,challenges.cloudflare.com
-DOMAIN-SUFFIX,skycdp.com
-DOMAIN-SUFFIX,amagi.tv
-DOMAIN-SUFFIX,cbsnews.com
-DOMAIN-SUFFIX,fast.nbcuni.com
-DOMAIN-SUFFIX,thehlive.com
-DOMAIN-SUFFIX,ftven.fr
-DOMAIN-SUFFIX,franceinfo.fr
-DOMAIN-SUFFIX,sky.com
-DOMAIN-SUFFIX,i9.ee
-DOMAIN,66e4bbba.wurl.com
-DOMAIN,d2e1asnsl7br7b.cloudfront.net
-DOMAIN,n24-cdn-live-ybc.ntv.co.jp
-DOMAIN,fa0c43a43680425aa5f8bd53044e0e94.mediatailor.ap-southeast-1.amazonaws.com
-DOMAIN,0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com
-DOMAIN,freqsyndlin.redbull.com
-
-# --- YouTube 内嵌流 ---
+# --- YouTube 内嵌视频流（仅保留切片域名，解锁 579~584 号 YT 轮播台） ---
 DOMAIN-SUFFIX,googlevideo.com
-DOMAIN-SUFFIX,youtube.com
-DOMAIN-SUFFIX,youtu.be
-DOMAIN-SUFFIX,ytimg.com
-DOMAIN-SUFFIX,ggpht.com
-DOMAIN-SUFFIX,googleusercontent.com
