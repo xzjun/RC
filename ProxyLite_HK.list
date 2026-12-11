@@ -1,6 +1,8 @@
 # 代理补充列表
 
 # 域名后缀匹配
+DOMAIN-SUFFIX,gooodies.bid
+DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,sourceforge.net
 DOMAIN-SUFFIX,waiguotai.top
 DOMAIN-SUFFIX,epg.pw
@@ -20,7 +22,6 @@ DOMAIN-SUFFIX,epg.zsdc.eu.org
 DOMAIN-SUFFIX,jsdelivr.net
 DOMAIN-SUFFIX,unpkg.com
 DOMAIN-SUFFIX,utvlive.top
-DOMAIN-SUFFIX,cmishow.com
 DOMAIN-SUFFIX,qd.je
 DOMAIN-SUFFIX,cc.cd
 DOMAIN-SUFFIX,indevs.in
@@ -28,12 +29,28 @@ DOMAIN-SUFFIX,shenniaokongque.top
 DOMAIN-SUFFIX,023168.xyz
 DOMAIN-SUFFIX,223789.xyz
 
+# 国际公开直播源（走香港 1x 节点更省流量）
+DOMAIN-SUFFIX,skycdp.com
+DOMAIN-SUFFIX,amagi.tv
+DOMAIN-SUFFIX,cbsnews.com
+DOMAIN-SUFFIX,fast.nbcuni.com
+DOMAIN-SUFFIX,thehlive.com
+DOMAIN-SUFFIX,ftven.fr
+DOMAIN-SUFFIX,franceinfo.fr
+DOMAIN-SUFFIX,sky.com
+DOMAIN-SUFFIX,i9.ee
+DOMAIN,66e4bbba.wurl.com
+DOMAIN,d2e1asnsl7br7b.cloudfront.net
+DOMAIN,n24-cdn-live-ybc.ntv.co.jp
+DOMAIN,fa0c43a43680425aa5f8bd53044e0e94.mediatailor.ap-southeast-1.amazonaws.com
+DOMAIN,0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com
+DOMAIN,freqsyndlin.redbull.com
+
 # 域名匹配
 DOMAIN,php.946985.filegear-sg.me
 DOMAIN,kan.waiguotai.top
 
 # 域名关键字匹配
-DOMAIN-KEYWORD,stream
 DOMAIN-KEYWORD,stream-link
 DOMAIN-KEYWORD,liangxin
 DOMAIN-KEYWORD,clubsim
