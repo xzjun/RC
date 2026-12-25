@@ -147,3 +147,8 @@ IP-CIDR,120.196.232.124/32,no-resolve
 IP-CIDR,120.198.234.196/30,no-resolve
 IP-CIDR,149.30.255.81/32,no-resolve
 IP-CIDR,173.208.177.34/32,no-resolve
+
+# Tailscale 直连(避免被代理/TUN 截走绕圈)
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,ts.net
+IP-CIDR,100.64.0.0/10,no-resolve
