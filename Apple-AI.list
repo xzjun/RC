@@ -1,24 +1,18 @@
-#1. Siri 语音与搜索核心
-DOMAIN-SUFFIX,guzzoni.apple.com
-DOMAIN-SUFFIX,smoot.apple.com
+# Apple Intelligence / Siri / Private Relay
+# 策略在 Loon 订阅时指定（新国自动策略），基础苹果服务走直连不在此列
+
+# Apple Intelligence / Siri
+DOMAIN,guzzoni.apple.com
 DOMAIN,api-siri-prod.apple.com
 DOMAIN,seed.siri.apple.com
 DOMAIN-KEYWORD,siri
-#2. Apple Intelligence 算力与 ChatGPT 匿名转发 (OHTTP Relay)
+
+# Private Relay
+DOMAIN,mask.icloud.com
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-h2.icloud.com
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
 DOMAIN-SUFFIX,apple-relay.akamaized.net
-DOMAIN-SUFFIX,cp4.cloudflare.com
-#3. Apple 底层掩码与云端网关 (支撑 PCC 私有云加密握手)
-DOMAIN,mask-api.fe.apple-dns.net
-DOMAIN,mask-t.apple-dns.net
-DOMAIN,mask.apple-dns.net
-DOMAIN-SUFFIX,gateway.icloud.com
-#4. Private Relay 掩码入口
-DOMAIN,mask.icloud.com
-DOMAIN,mask-api.icloud.com
-DOMAIN,mask-h2.icloud.com
-# 5. 仅针对锁区检测做精准代理 (不影响国内高德地图)
-DOMAIN,gspe1-ssl.ls.apple.com
