@@ -57,3 +57,6 @@ DOMAIN-KEYWORD,clubsim
 # 节点服务与粤通
 DOMAIN-SUFFIX,lxyun.xyz
 DOMAIN-SUFFIX,yuetong.online
+# IPTV 订阅源
+DOMAIN-SUFFIX,filegear-sg.me
+DOMAIN-SUFFIX,gzstv.com
