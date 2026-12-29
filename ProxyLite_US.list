@@ -1,4 +1,6 @@
 # 美国代理补充列表
 
 DOMAIN-SUFFIX,ogs.google.com
+DOMAIN-SUFFIX,accounts.google.com
+DOMAIN-SUFFIX,accounts.google.com.sg
 DOMAIN-SUFFIX,telustvplus.com
