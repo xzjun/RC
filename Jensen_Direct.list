@@ -152,3 +152,6 @@ IP-CIDR,173.208.177.34/32,no-resolve
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,ts.net
 IP-CIDR,100.64.0.0/10,no-resolve
+
+# 115网盘直连(清理助手/ali2115)
+DOMAIN-SUFFIX,115.com
